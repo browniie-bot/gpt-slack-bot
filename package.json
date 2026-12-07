@@ -20,7 +20,7 @@
     "@slack/bolt": "^3.13.0",
     "dotenv": "^16.0.3",
     "gpt3-tokenizer": "^1.1.5",
-    "openai": "^3.2.1",
+    "openai": "^7.70.0",
     "reflect-metadata": "^0.1.13",
     "rxjs": "^7.2.0"
   },
