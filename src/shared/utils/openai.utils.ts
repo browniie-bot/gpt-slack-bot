@@ -1,6 +1,6 @@
-import { ChatCompletionRequestMessage } from 'openai';
+import OpenAI from 'openai';
 
-export const getOpenAiPayload = (message: string, action: string): ChatCompletionRequestMessage[] => {
+export const getOpenAiPayload = (message: string, action: string): OpenAI.Chat.ChatCompletionMessageParam[] => {
   return [
     {
       role: 'system',
@@ -14,7 +14,7 @@ export const getOpenAiPayload = (message: string, action: string): ChatCompletio
 };
 
 export const getMessageContent = (result: any) => {
-  const choice = result.data.choices.shift();
+  const choice = result.choices.shift();
   const message = choice ? choice.message : null;
 
   if (!message || !message.content) {
