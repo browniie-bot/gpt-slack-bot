@@ -1,9 +1,11 @@
 import { WebClient } from '@slack/web-api';
 import { Lang } from '../../models/language.model';
-import { App, AppMentionEvent, SayFn } from '@slack/bolt';
+import { App, SayFn, types } from '@slack/bolt';
 import { openai } from '@slack/clients/openai.client';
 import { summarizeHandler } from '@slack/handlers/summarize.handler';
 import { botResponses } from '@constants/messages/bot.message';
+
+type AppMentionEvent = types.AppMentionEvent;
 
 class SlackApp {
   private static instance: App;

@@ -1,4 +1,6 @@
-import { AppMentionEvent, SayFn } from '@slack/bolt';
+import { SayFn, types } from '@slack/bolt';
+
+type AppMentionEvent = types.AppMentionEvent;
 import { WebClient } from '@slack/web-api';
 import { Lang } from '../../models/language.model';
 import { openai } from '@slack/clients/openai.client';

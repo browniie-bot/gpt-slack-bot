@@ -7,9 +7,7 @@ export const getThreadMessages = async (slackClient: WebClient, channel: string,
 
 export const getConversationMembers = async (slackClient: WebClient, channel: string, ts: string) => {
   const result = await slackClient.conversations.members({
-    channel: channel,
-    ts: ts,
-    inclusive: true
+    channel: channel
   });
 
   return result.members || [];
